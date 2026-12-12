@@ -106,5 +106,34 @@
   </footer>
 
 </div>
+<script>
+/* The download counter. The buttons above are plain links and this never
+   touches them: it only sends a short note to the server after the tap, and
+   every error is swallowed. A slow, blocked or broken counter cannot stop or
+   delay a download, and with scripting off the page works exactly as before. */
+(function () {
+  var COUNTER = "https://tool-box-ybad.netlify.app/.netlify/functions/api?route=download&app=";
+  function note(app) {
+    var address = COUNTER + app;
+    try {
+      if (navigator.sendBeacon && navigator.sendBeacon(address)) return;
+    } catch (e) {}
+    try {
+      var request = new XMLHttpRequest();
+      request.open("GET", address, true);
+      request.send(null);
+    } catch (e) {}
+  }
+  function watch(link, app) {
+    link.addEventListener("click", function () { note(app); }, false);
+  }
+  var links = document.getElementsByTagName("a");
+  for (var i = 0; i < links.length; i++) {
+    var saved = links[i].getAttribute("download") || "";
+    if (!saved) continue;
+    watch(links[i], /hidden/i.test(saved) ? "hidden-tts" : "tool-box");
+  }
+})();
+</script>
 </body>
 </html>
