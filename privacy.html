@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy, Vishal Technology for Blind</title>
+<meta name="description" content="What the Tool Box app and the Hidden TTS app do with your information, in plain words.">
+<style>
+  :root {
+    --ink: #17151a;
+    --ink-2: #4a4649;
+    --page: #ffffff;
+    --line: #d9d6d4;
+    --accent: #1d5c4f;
+    --note: #f4efec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f4f2f0;
+      --ink-2: #c6c1bd;
+      --page: #16151a;
+      --line: #3b3840;
+      --accent: #86d3bd;
+      --note: #24222a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 24px 20px 56px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 1.35rem; line-height: 1.25; margin: 0 0 12px; }
+  h3 { font-size: 1.1rem; margin: 0 0 6px; }
+  p { margin: 0 0 16px; }
+  .sub { color: var(--ink-2); margin: 0 0 8px; }
+  .date { color: var(--ink-2); font-size: 0.95rem; margin: 0 0 20px; }
+  section { border-top: 1px solid var(--line); padding-top: 24px; margin-top: 32px; }
+  h3 + p { margin-top: 0; }
+  h3 { margin-top: 20px; }
+  ul { padding-left: 1.3em; margin: 0 0 16px; }
+  li { margin-bottom: 12px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  footer { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 20px; color: var(--ink-2); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="sub">Vishal Technology for Blind</p>
+    <p class="date">Last updated 2 January 2027</p>
+  </header>
+
+  <main>
+    <p>This page says what the Tool Box app and the Hidden TTS app do with your information. It describes what the apps actually send, and it is written to be read aloud.</p>
+
+    <section aria-labelledby="who">
+      <h2 id="who">Who we are</h2>
+      <p>Vishal Technology for Blind makes free Android apps for blind and low vision people. This page covers two apps, Tool Box and Hidden TTS. Both are free. Neither app sells anything, shows adverts, or sells your information.</p>
+    </section>
+
+    <section aria-labelledby="toolbox">
+      <h2 id="toolbox">Tool Box</h2>
+      <p>Most of Tool Box works without the internet. It uses the internet only for the things below.</p>
+
+      <h3>Your account</h3>
+      <p>Tool Box needs an account to open. When you make one, the app sends your username and your password to the Tool Box server. The server does not keep the password. It turns the password into a scrambled value that cannot be turned back into the password, and keeps that instead.</p>
+      <p>The server keeps these things about the account: the username, the scrambled password, the date the account was made, the date you last logged in, how many times you have logged in, and whether the account is blocked. Nothing else is asked for. There is no name, no email address, no phone number and no location.</p>
+      <p>When you log in, the server gives the phone a session token. The phone keeps it sealed with a key that stays inside Android, and sends it with each request instead of your password.</p>
+
+      <h3>The AI assistant and voice chat</h3>
+      <p>When you ask the assistant something, the app sends the conversation and your username to the Tool Box server. The server passes the conversation to an AI service, and sends the answer back. The AI services the server uses are Groq, Google Gemini and OpenRouter. Your conversation is not saved on the server. It is passed on, answered, and dropped.</p>
+      <p>Voice chat works the same way. The phone's own speech recogniser turns what you say into text, and only that text is sent.</p>
+      <p>Because the question goes to an AI service, do not type or say passwords, bank details or other private numbers into the assistant.</p>
+
+      <h3>The cash reader</h3>
+      <p>Along with the phone's own reading, the cash reader can send one photo of the note to the server. The photo is made smaller first, and the server asks a vision AI service which note it can see. The photo is used for that one answer and is not saved.</p>
+
+      <h3>Text read aloud in a server voice</h3>
+      <p>If you pick one of the server voices, the text to be read and the name of the voice are sent to the server, which asks the speech service for the audio and sends the audio back. The server keeps the audio it made for a short announcement sentence, so the same sentence is not made twice. If you pick a voice that is on your phone, nothing is sent.</p>
+
+      <h3>Translation</h3>
+      <p>The text you translate is sent to a translation service: Google's translation service first, and MyMemory, a free service, if that fails. The text and the two languages are sent, and nothing else.</p>
+
+      <h3>Weather and currency</h3>
+      <p>Weather sends the name of the city to Open-Meteo, a free weather service. The currency tool sends the currency code, such as USD, to the Frankfurter rate service. The app never asks for your location, and never sends it.</p>
+
+      <h3>Crash reports</h3>
+      <p>If the app crashes, it writes a report on the phone. A report holds the app version, the Android version, the phone's make and model, the name of the screen that was open, the name of the thread, and the technical error text. It does not hold your documents, your photos, your notes, your password, or anything you typed.</p>
+      <p>The report is sent to the server the next time the app opens, or when you press Send crash report in Settings. Reports on the server are kept for 60 days, and then deleted. The phone keeps at most five reports.</p>
+
+      <h3>What stays on your phone</h3>
+      <p>Everything else. Your documents, PDFs, photos, recordings, notes and the files in Private Box stay on your phone, in the Tool Box folder in the phone's storage. Your contacts are read only on the phone, for the call and message tools, and are never sent anywhere.</p>
+    </section>
+
+    <section aria-labelledby="hidden">
+      <h2 id="hidden">Hidden TTS</h2>
+      <p>Hidden TTS is a talking voice for your phone. It has no account and no sign in, and it sends nothing about you to us.</p>
+      <ul>
+        <li>The speaking happens on your phone. Text that an app asks it to read is read on the phone and is not sent anywhere.</li>
+        <li>Neural voices are downloaded once, when you ask for one, from the sherpa-onnx project on GitHub. The download asks for the voice model and nothing about you.</li>
+        <li>The update check reads one public file on GitHub to see whether a newer version exists. It sends nothing about you or your phone.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="site">
+      <h2 id="site">This website</h2>
+      <p>The download buttons on this site tell the server which app was downloaded, so the number of downloads can be counted. Nothing about you is sent with it.</p>
+    </section>
+
+    <section aria-labelledby="keeping">
+      <h2 id="keeping">How long we keep things</h2>
+      <ul>
+        <li>The account: kept until you ask for it to be deleted.</li>
+        <li>Crash reports on the server: 60 days, then deleted.</li>
+        <li>The session token: replaced at each login, and it stops working when you log out or the account is blocked.</li>
+        <li>Questions, answers, photos, translations and spoken text: not kept.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Deleting your data, and questions</h2>
+      <p>To have your account and its crash reports deleted, or to ask anything about this page, write in the WhatsApp group. That is how to reach us.</p>
+      <ul>
+        <li><a href="https://chat.whatsapp.com/JAriVuKyt44IZTNr7Rgphu">WhatsApp group</a></li>
+        <li><a href="https://whatsapp.com/channel/0029Vb7eoyHH5JM8OVLZFN2G">WhatsApp channel</a></li>
+        <li><a href="https://www.youtube.com/@vishaltechnologyforblind">YouTube channel</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="changes">
+      <h2 id="changes">Changes to this page</h2>
+      <p>If what the apps send changes, this page changes with it, and the date at the top changes too.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="./">Vishal Technology for Blind home</a></p>
+    <p>Nothing is sold on this page.</p>
+  </footer>
+
+</div>
+</body>
+</html>
